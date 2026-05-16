@@ -48,7 +48,7 @@ export default function Home() {
               </p>
             </div>
             <a
-              href="https://github.com"
+              href="https://github.com/pablocaeg/fhir-playground"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-muted hover:text-fg transition-colors"
