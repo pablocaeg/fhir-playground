@@ -1,0 +1,40 @@
+{
+  "name": "fhir-playground",
+  "version": "1.0.0",
+  "description": "Interactive playground for exploring healthcare data standards, FHIR resources, and EHDS compliance",
+  "author": "Pablo Carrasco",
+  "license": "MIT",
+  "keywords": [
+    "fhir",
+    "hl7",
+    "healthcare",
+    "interoperability",
+    "ehds",
+    "european-health-data-space",
+    "clinical-data",
+    "patient-summary"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.10.2",
+    "lucide-react": "^1.16.0",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
